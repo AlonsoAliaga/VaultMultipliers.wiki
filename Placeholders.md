@@ -7,7 +7,7 @@ Returns plugin version
 Returns plugin developer
 ### %vaultmultipliers_additional_multiplier%
 Returns additional multiplier\
-**Example:** `2.0`
+**Example:** `2.0` or `0.0`
 ### %vaultmultipliers_additional_multiplier_format%
 Returns additional multiplier in format.\
 **Example:** `+2.0x` or `None :(`
