@@ -1,4 +1,4 @@
-Welcome to the VaultMultipliers wiki!
+# Welcome to the VaultMultipliers wiki!
 
 ![Logo](https://i.imgur.com/BSXTmWR.png)
 
