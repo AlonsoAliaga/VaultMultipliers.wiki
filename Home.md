@@ -14,7 +14,8 @@ If you are not a developer but a plugin you use depend on it, just download the 
 - [Issue tracker](https://github.com/AlonsoAliaga/VaultMultipliers/issues)
 - [Donate](https://paypal.me/AlonsoAliaga)
 - [bStats](https://bstats.org/plugin/bukkit/VaultMultipliers)
-- [DeveloperAPI](https://github.com/AlonsoAliaga/VaultMultipliers/wiki/DeveloperAPI)
+- [Providing multipliers](https://github.com/AlonsoAliaga/VaultMultipliers/wiki/Providing-multipliers)
+- [Using multipliers](https://github.com/AlonsoAliaga/VaultMultipliers/wiki/Using-multipliers)
 
 ## Plugin statistics
 ![bStats.org](https://bstats.org/signatures/bukkit/VaultMultipliers.svg)
