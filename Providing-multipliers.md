@@ -4,9 +4,12 @@ Adding new multipliers is really simple.\
 \
 First, we need to make sure the plugin is enabled.
 ```java
-if(getServer().getPluginManager().getPlugin("VaultMultiplier") != null) {
-   //Code here
-}
+    @Override
+    public void onEnable() {
+        if(getServer().getPluginManager().getPlugin("VaultMultiplier") != null) {
+            //Code here
+        }
+    }
 ```
 \
 Second, we need to create a class that extends `com.alonsoaliaga.vaultmultipliers.multipliers.Multiplier`.\
@@ -37,14 +40,17 @@ public class MultiplierHook extends Multiplier {
 \
 Third, in our main class we create a new instance for MultiplierHook.
 ```java
-if(getServer().getPluginManager().getPlugin("VaultMultiplier") != null) {
-   MultiplierHook multiplierHook = new MultiplierHook(this);
-   if(multiplierHook.isRegistered()) {
-      getServer().getConsoleSender().sendMessage("VaultMultiplier hooked successfully!");
-   }else{
-      getServer().getConsoleSender().sendMessage("VaultMultiplier couldn't hook successfully!");
+    @Override
+    public void onEnable() {
+       if(getServer().getPluginManager().getPlugin("VaultMultiplier") != null) {
+          MultiplierHook multiplierHook = new MultiplierHook(this);
+          if(multiplierHook.isRegistered()) {
+             getServer().getConsoleSender().sendMessage("VaultMultiplier hooked successfully!");
+          }else{
+             getServer().getConsoleSender().sendMessage("VaultMultiplier couldn't be hooked successfully!");
+          }
+      }
    }
-}
 ```
 
 Forth, we connect the methods we implemented with our own multiplier system.
