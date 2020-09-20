@@ -25,6 +25,7 @@ Second, we get API instance and assign it.
 package com.alonsoaliaga.exampleplugin;
 
 import org.bukkit.plugin.java.JavaPlugin;
+import com.alonsoaliaga.vaultmultipliers.VaultMultipliers;
 import com.alonsoaliaga.vaultmultipliers.multipliers.Multiplier;
 
 public class ExamplePlugin extends JavaPlugin {
@@ -64,6 +65,9 @@ The whole command will look like this:
 package com.alonsoaliaga.exampleplugin;
 
 import org.bukkit.plugin.java.JavaPlugin;
+import org.bukkit.entity.Player;
+
+import com.alonsoaliaga.vaultmultipliers.VaultMultipliers;
 import com.alonsoaliaga.vaultmultipliers.multipliers.Multiplier;
 
 public class ExamplePlugin extends JavaPlugin {
